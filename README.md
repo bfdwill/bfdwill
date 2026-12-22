@@ -3,7 +3,9 @@
 <h2>👨‍💻 Projects:</h2>
 
 - <b>W.I.P</b>
-  - [Homelab Security Project](https://github.com/bfdwill/thetrenches)
+  - [How My Home Lab Is Wired (live demo)](https://homelab-explainer.vercel.app)
+  - Homelab Security Project (private repo)
+  - [Life-RPG Habit Tracker](https://github.com/bfdwill/life-maxxx)
 - <b>Recommend some ideas</b>
 <h2> 🤳 Connect with me:</h2>
 
